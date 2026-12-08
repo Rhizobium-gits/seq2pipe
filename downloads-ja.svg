@@ -12,9 +12,9 @@
 <text x="32" y="193.0" fill="#555555" font-size="11" text-anchor="end">15</text>
 <line x1="40" x2="780" y1="128.0" y2="128.0" stroke="#2a2a2a" stroke-width="1"/>
 <text x="32" y="132.0" fill="#555555" font-size="11" text-anchor="end">30</text>
-<path d="M40.0,250 L40.0,156.5 L96.9,156.5 L153.8,156.5 L210.8,156.5 L267.7,156.5 L324.6,156.5 L381.5,156.5 L438.5,156.5 L495.4,156.5 L552.3,156.5 L609.2,156.5 L666.2,156.5 L666.2,250 Z" fill="#ffffff" fill-opacity="0.08"/>
-<polyline points="40.0,156.5 96.9,156.5 153.8,156.5 210.8,156.5 267.7,156.5 324.6,156.5 381.5,156.5 438.5,156.5 495.4,156.5 552.3,156.5 609.2,156.5 666.2,156.5" fill="none" stroke="#ffffff" stroke-width="2"/>
-<polyline points="40.0,250.0 96.9,250.0 153.8,250.0 210.8,250.0 267.7,250.0 324.6,250.0 381.5,250.0 438.5,250.0 495.4,250.0 552.3,250.0 609.2,250.0 666.2,250.0" fill="none" stroke="#e6c56b" stroke-width="2"/>
+<path d="M40.0,250 L40.0,156.5 L96.9,156.5 L153.8,156.5 L210.8,156.5 L267.7,156.5 L324.6,156.5 L381.5,156.5 L438.5,156.5 L495.4,156.5 L552.3,156.5 L609.2,156.5 L666.2,156.5 L723.1,156.5 L723.1,250 Z" fill="#ffffff" fill-opacity="0.08"/>
+<polyline points="40.0,156.5 96.9,156.5 153.8,156.5 210.8,156.5 267.7,156.5 324.6,156.5 381.5,156.5 438.5,156.5 495.4,156.5 552.3,156.5 609.2,156.5 666.2,156.5 723.1,156.5" fill="none" stroke="#ffffff" stroke-width="2"/>
+<polyline points="40.0,250.0 96.9,250.0 153.8,250.0 210.8,250.0 267.7,250.0 324.6,250.0 381.5,250.0 438.5,250.0 495.4,250.0 552.3,250.0 609.2,250.0 666.2,250.0 723.1,250.0" fill="none" stroke="#e6c56b" stroke-width="2"/>
 <circle cx="40.0" cy="156.5" r="2.6" fill="#ffffff"/>
 <circle cx="96.9" cy="156.5" r="2.6" fill="#ffffff"/>
 <circle cx="153.8" cy="156.5" r="2.6" fill="#ffffff"/>
@@ -27,6 +27,7 @@
 <circle cx="552.3" cy="156.5" r="2.6" fill="#ffffff"/>
 <circle cx="609.2" cy="156.5" r="2.6" fill="#ffffff"/>
 <circle cx="666.2" cy="156.5" r="2.6" fill="#ffffff"/>
+<circle cx="723.1" cy="156.5" r="2.6" fill="#ffffff"/>
 <circle cx="40.0" cy="250.0" r="2.4" fill="#e6c56b"/>
 <circle cx="96.9" cy="250.0" r="2.4" fill="#e6c56b"/>
 <circle cx="153.8" cy="250.0" r="2.4" fill="#e6c56b"/>
@@ -39,9 +40,10 @@
 <circle cx="552.3" cy="250.0" r="2.4" fill="#e6c56b"/>
 <circle cx="609.2" cy="250.0" r="2.4" fill="#e6c56b"/>
 <circle cx="666.2" cy="250.0" r="2.4" fill="#e6c56b"/>
+<circle cx="723.1" cy="250.0" r="2.4" fill="#e6c56b"/>
 <text x="40" y="268" fill="#555555" font-size="11">2026-11-26</text>
 <text x="780" y="268" fill="#555555" font-size="11" text-anchor="end">2026-12-09</text>
 <rect x="40" y="286" width="14" height="3" fill="#ffffff"/><text x="60" y="291" fill="#8a8a8a" font-size="11">累計</text>
 <rect x="114" y="286" width="14" height="3" fill="#e6c56b"/><text x="134" y="291" fill="#8a8a8a" font-size="11">auralune.tech 経由</text>
-<text x="780" y="291" fill="#555555" font-size="10.5" text-anchor="end">更新 2026-12-07 02:52 UTC · 記録は 2026-11-26 から（それより前の分は最初の点に含む）</text>
+<text x="780" y="291" fill="#555555" font-size="10.5" text-anchor="end">更新 2026-12-08 07:16 UTC · 記録は 2026-11-26 から（それより前の分は最初の点に含む）</text>
 </g></svg>
