@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T23:59:52Z",
+  "updated": "2026-12-21T00:43:22Z",
   "product": "seq2pipe",
-  "total": 23,
-  "release": 3,
+  "total": 25,
+  "release": 5,
   "clone": 20,
   "site": 0,
   "site_source": 0,
@@ -198,6 +198,14 @@
       "site": 0,
       "site_source": 0,
       "at": "2026-12-19T23:59:52Z"
+    },
+    "2026-12-21": {
+      "total": 25,
+      "release": 5,
+      "clone": 20,
+      "site": 0,
+      "site_source": 0,
+      "at": "2026-12-21T00:43:22Z"
     }
   },
   "clones": {
@@ -257,7 +265,7 @@
     {
       "tag": "v2.0.0",
       "published": "2026-03-29T03:31:20Z",
-      "downloads": 3
+      "downloads": 5
     },
     {
       "tag": "v3.0.0",
